@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NinjaTrader Risk Tool</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #1e293b;
+      color: #38bdf8;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 52px;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    p {
+      font-size: 20px;
+      color: #cbd5e1;
+      max-width: 760px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      margin-top: 32px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .primary {
+      background: #38bdf8;
+      color: #020617;
+    }
+
+    .secondary {
+      border: 1px solid #334155;
+      color: white;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 60px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 24px;
+      border-radius: 16px;
+      border: 1px solid #334155;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #38bdf8;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">NinjaTrader 8 Add-on for Prop Traders</span>
+
+    <h1>Trade with the right position size before you risk your funded account.</h1>
+
+    <p>
+      A NinjaTrader 8 risk management tool designed for prop firm traders.
+      Automatically calculate position sizes, manage stop-loss risk, use one-click order entry,
+      and protect your account with risk limits.
+    </p>
+
+    <div class="buttons">
+      <a href="#" class="btn primary">Join the waitlist</a>
+      <a href="#" class="btn secondary">See key features</a>
+    </div>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Automatic position sizing</h3>
+        <p>Calculate trade size based on account risk, stop-loss distance, and prop firm rules.</p>
+      </div>
+
+      <div class="card">
+        <h3>One-click order entry</h3>
+        <p>Enter trades faster while keeping risk predefined and controlled.</p>
+      </div>
+
+      <div class="card">
+        <h3>Breakeven management</h3>
+        <p>Move stops to breakeven and protect capital when trades start moving in your favor.</p>
+      </div>
+
+      <div class="card">
+        <h3>Account risk limits</h3>
+        <p>Set daily and account-level risk limits to reduce the chance of blowing a funded account.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
